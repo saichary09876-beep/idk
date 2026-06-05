@@ -1,0 +1,6 @@
+{
+  "name": "Professional Network Hub",
+  "description": "A professional networking platform with real-time chat, feed sharing, encrypted file sharing, analytics, and member onboarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
